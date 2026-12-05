@@ -1,4 +1,4 @@
-const VER = '20261205-185935';
+const VER = '20261205-190058';
 const CACHE = 'esg-' + VER;
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil((async () => {
